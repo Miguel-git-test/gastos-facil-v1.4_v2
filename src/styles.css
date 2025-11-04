@@ -1,0 +1,213 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #e8ebed;
+  margin: 0;
+  padding: 1rem;
+  color: #222;
+}
+
+.container {
+  max-width: 480px;
+  margin: 0 auto;
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #00C6E0;
+  font-weight: 700;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-top: 1rem;
+  box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.tab {
+  padding: 0.6rem;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #00C6E0;
+  color: white;
+  border: none;
+}
+
+.btn {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn.primary {
+  background: #00C6E0;
+  color: white;
+  border: none;
+}
+
+.btn.small {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+.grow {
+  flex: 1;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.list {
+  margin-top: 1rem;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-radius: 10px;
+  padding: 0.7rem;
+  margin-bottom: 0.5rem;
+  box-shadow: 0 0 4px rgba(0,0,0,0.05);
+}
+
+.money-pos {
+  color: #007b33;
+}
+
+.money-neg {
+  color: #d00000;
+}
+
+.muted {
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.period-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.block-gap {
+  margin-bottom: 1rem;
+}
+
+.chip {
+  background: #00C6E0;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+}
+
+footer {
+  text-align: center;
+  margin-top: 1rem;
+  color: #555;
+  font-size: 0.85rem;
+}
+/* ---- Diseño táctil optimizado ---- */
+
+input, select, button {
+  font-size: 1rem;
+  min-height: 48px; /* Altura mínima recomendada para pulgar */
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 0.6rem 0.8rem;
+  box-sizing: border-box;
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.row {
+  gap: 0.8rem;
+}
+
+.btn {
+  font-size: 1rem;
+  min-height: 48px;
+  border-radius: 12px;
+}
+
+.btn.small {
+  min-height: 40px;
+}
+
+.btn.primary {
+  background: #00C6E0;
+  border: none;
+  color: white;
+}
+
+select {
+  width: 100%;
+}
+
+input[type="text"],
+input[type="date"] {
+  width: 100%;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+/* Más separación en la zona de edición */
+.card .row + .row {
+  margin-top: 0.8rem;
+}
+
+/* Más margen para botones dentro del formulario */
+.card button {
+  margin-top: 0.5rem;
+}
+
+/* Espaciado en pantallas pequeñas */
+@media (max-width: 600px) {
+  body {
+    padding: 0.5rem;
+  }
+
+  .container {
+    padding: 0.8rem;
+  }
+
+  .btn, input, select {
+    font-size: 1.05rem;
+  }
+}
+
